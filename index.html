@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpenseTracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <h2>Expense Tracker</h2>
+
+            <nav>
+                <ul>
+                    <li><a href="#"><span></span>Home</a></li>
+                    <li><a href="#"><span>🍔</span>Food</a></li>
+                    <li><a href="#"><span>💊</span>Health</a></li>
+                    <li><a href="#"><span>🛩️</span>Travelling</a></li>
+                    <li><a href="#"><span>🛍️</span>Shopping</a></li>
+                    <li><a href="#"><span>🏡</span>Household</a></li>
+                    <li><a href="#"><span>👤</span>Personal</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <section class="dashboard">
+                <h1>DashBoard</h1>
+                <p>My Expense Tracker</p>
+                <div class="summary-cards">
+                    <div class="summary-card">
+                        <h3>Total Income</h3>
+                        <h2>₹0.00</h2>
+                        <p>Your Total Income</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Total Spendings</h3>
+                        <h2>₹0.00</h2>
+                        <p>Your total spendings</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Today Expenses</h3>
+                        <h2>₹0.00</h2>
+                        <p>Your spending today</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3>AVG Expenses</h3>
+                        <h2>₹0.00</h2>
+                        <p>Average daily spendings</p>
+                    </div>
+                </div>
+
+                <section class="spending-overview">
+                    <h2>Spending Overview</h2>
+                    <canvas id="spending-chart" width="600" height="300">
+                    </canvas>
+                </section>
+                <section class="recent-transactions">
+                    <h2>Recent Transactions</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Description</th>
+                                <th>Category</th>
+                                <th>Amount</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </section>
+            </section>
+
+            <!--Category Section-->
+            <section class="category-page">
+                <h1 class="category-title">Food Expenses</h1>
+                <p>Manage Your Expenses Here.</p>
+
+                <div class="category-total">
+                    <h3>Total Expenses</h3>
+                    <h2>₹0.00</h2>
+                </div>
+
+                    <form id="expense-form">
+                        <label for="description">Description</label>
+                        <input type="text" id="description" placeholder="Enter Description" required>
+
+                        <label for="amount">Amount</label>
+                        <input type="number" id="amount" placeholder="Enter Amount" min="0.01" step="0.01" required>
+
+                        <label for="date">Date</label>
+                        <input type="date" id="date" required>
+
+                        <button type="submit">Save Expense</button>
+                    </form>
+                    <section class="category-transactions">
+                        <h2>Recent Food Transactions</h2>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Description</th>
+                                    <th>Amount</th>
+                                    <th>Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="category-transactions-list">
+
+                            </tbody>
+                        </table>
+                    </section>
+            </section>
+        </main>
+
+    </div>
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
