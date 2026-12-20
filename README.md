@@ -1,21 +1,19 @@
-# PersonalExpenseTracker-sv225
-
-💰 Personal Expense Tracker
+# 💰 Personal Expense Tracker
 
 A simple and interactive expense management application built using **HTML, CSS, and Vanilla JavaScript** to track daily expenses and monitor spending through a dashboard.
 
-🚀 Features
+## 🚀 Features
 
-Dashboard:- Displays total income, total spending, today's expenses, and average expenses.
-Expense Management:- Add, edit, and delete transactions.
-Categories:- Organize expenses into Food, Health, Travelling, Shopping, Household, and Personal.
-Recent Transactions:- View all transactions or category-specific expenses.
-Spending Chart:- Visualize category-wise expenses using a dynamic bar chart.
-Local Storage:- Save expense records in the browser.
-API Integration:- Demonstrates GET and POST requests using Fetch API.
-Input Validation:- Validate expense details before submission.
+- **Dashboard:** Displays total income, total spending, today's expenses, and average expenses.
+- **Expense Management:** Add, edit, and delete transactions.
+- **Categories:** Organize expenses into Food, Health, Travelling, Shopping, Household, and Personal.
+- **Recent Transactions:** View all transactions or category-specific expenses.
+- **Spending Chart:** Visualize category-wise expenses using a dynamic bar chart.
+- **Local Storage:** Save expense records in the browser.
+- **API Integration:** Demonstrates GET and POST requests using Fetch API.
+- **Input Validation:** Validate expense details before submission.
 
- 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
@@ -27,9 +25,9 @@ Input Validation:- Validate expense details before submission.
 - Canvas API
 - JavaScript Modules
 
-📂 Project Structure
+## 📂 Project Structure
 
-text
+```text
 PersonalExpenseTracker-sv225/
 │
 └── js/
@@ -38,36 +36,39 @@ PersonalExpenseTracker-sv225/
     ├── script.js
     ├── storage.js
     └── api.js
+```
 
-JavaScript Files
+### JavaScript Files
 
-script.js: Main application logic, DOM manipulation, expense operations, dashboard, and chart.
-storage.js: Saves and retrieves expense records using Local Storage.
-api.js: Handles external API requests using Fetch API.
+- **script.js:** Main application logic, DOM manipulation, expense operations, dashboard, and chart.
+- **storage.js:** Saves and retrieves expense records using Local Storage.
+- **api.js:** Handles external API requests using Fetch API.
 
- ⚙️ How to Run
+## ⚙️ How to Run
 
 1. Clone the repository:
 
+   ```bash
    git clone https://github.com/Satyavinay225/PersonalExpenseTracker-sv225.git
+   ```
 
-3. Open the project in Visual Studio Code.
-4. Navigate to the js folder.
-5. Open index.html using Live Server.
+2. Open the project in Visual Studio Code.
+3. Navigate to the `js` folder.
+4. Open `index.html` using Live Server.
 
-🔌 API Integration
+## 🔌 API Integration
 
-Uses JSONPlaceholder as a sample REST API.
+Uses [JSONPlaceholder](https://jsonplaceholder.typicode.com/) as a sample REST API.
 
-GET: Retrieve sample data.
-POST:Send expense data.
-JSON: Handle API data.
-Async/Await: Manage asynchronous requests.
-Error Handling: Handle network and HTTP errors.
+- **GET:** Retrieve sample data.
+- **POST:** Send expense data.
+- **JSON:** Handle API data.
+- **Async/Await:** Manage asynchronous requests.
+- **Error Handling:** Handle network and HTTP errors.
 
-Note: Expense records are stored locally. JSONPlaceholder is used only for API testing.*
+*Note: Expense records are stored locally. JSONPlaceholder is used only for API testing.*
 
-🎯 Learning Outcomes
+## 🎯 Learning Outcomes
 
 - JavaScript fundamentals and ES6+ features.
 - Arrays, objects, and array methods.
@@ -77,7 +78,7 @@ Note: Expense records are stored locally. JSONPlaceholder is used only for API t
 - Fetch API, Promises, and Async/Await.
 - Modular JavaScript using import and export.
 
-🔮 Future Improvements
+## 🔮 Future Improvements
 
 - Make the predefined monthly salary of ₹50,000 editable.
 - Display cumulative category-wise expenses instead of only the selected day's total.
@@ -85,12 +86,13 @@ Note: Expense records are stored locally. JSONPlaceholder is used only for API t
 - Improve charts and expense filtering.
 - Integrate a backend database and user authentication.
 
- 👨‍💻 Author
+## 👨‍💻 Author
 
-B.S.V.V.S. Satya Vinay
+**B.S.V.V.S. Satya Vinay**
 
- GitHub: [Satyavinay225](https://github.com/Satyavinay225)
- Project Repository: [PersonalExpenseTracker-sv225](https://github.com/Satyavinay225/PersonalExpenseTracker-sv225)
+- GitHub: [Satyavinay225](https://github.com/Satyavinay225)
+- Project Repository: [PersonalExpenseTracker-sv225](https://github.com/Satyavinay225/PersonalExpenseTracker-sv225)
 
+---
 
 ⭐ If you find this project useful, consider giving it a star!
